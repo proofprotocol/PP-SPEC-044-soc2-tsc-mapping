@@ -1,7 +1,7 @@
 # PP-SPEC-044: Proof of Efficacy Mapping to SOC 2 Trust Services Criteria
 
 **Status:** DRAFT v0.1  
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-044-SOC2-Trust-Services-Criteria-Mapping.md`](./PP-SPEC-044-SOC2-Trust-Services-Criteria-Mapping.md)

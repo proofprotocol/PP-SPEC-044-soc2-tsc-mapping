@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-044: Proof of Efficacy Mapping to SOC 2 Trust Services Criteria
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
